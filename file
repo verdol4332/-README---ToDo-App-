@@ -1,0 +1,66 @@
+# 📝 ToDoFlow – простий застосунок для керування задачами
+
+![GitHub top language](https://img.shields.io/github/languages/top/username/todoflow)
+![GitHub stars](https://img.shields.io/github/stars/username/todoflow?style=social)
+![License](https://img.shields.io/github/license/username/todoflow)
+
+ToDoFlow — легкий та зручний застосунок для щоденного планування, створений за допомогою React, Node.js та MongoDB. Підходить для особистого використання або для командної співпраці.
+
+---
+
+## 📸 Скриншоти
+
+![screenshot1](https://via.placeholder.com/800x400)
+![screenshot2](https://via.placeholder.com/800x400)
+
+---
+
+## 🔗 Демо
+
+👉 [Відкрити живу версію](https://todoflow-demo.vercel.app)
+
+---
+
+## 🚀 Функції
+
+- ✅ Створення / редагування / видалення задач
+- ⏰ Повідомлення про дедлайни
+- 👥 Спільна робота з іншими користувачами
+- 📊 Аналітика продуктивності
+- ☁️ Синхронізація з хмарою
+
+---
+
+## 🧰 Технології
+
+| Частина     | Технології         |
+|-------------|--------------------|
+| Frontend    | React, Tailwind CSS|
+| Backend     | Node.js, Express   |
+| База даних  | MongoDB, Mongoose  |
+| CI/CD       | GitHub Actions     |
+| Хостинг     | Vercel + MongoDB Atlas |
+
+---
+
+## 📦 Встановлення
+
+### Клонування репозиторію
+
+```bash
+git clone https://github.com/username/todoflow.git
+cd todoflow
+
+MONGO_URI=your_mongodb_uri
+JWT_SECRET=your_jwt_secret
+MONGO_URI=your_mongodb_uri
+JWT_SECRET=your_jwt_secret
+
+
+todoflow/
+├── client/         # React клієнт
+├── server/         # Express API
+├── tests/          # Тести
+├── .env            # Змінні середовища
+├── README.md
+└── ...
